@@ -204,8 +204,7 @@ export default function Home() {
     {
       pregunta:
         "¿Por qué es necesaria la Valoración Inicial si ya sé lo que quiero?",
-      respuesta:
-        `Aunque sepas lo que quieres, la valoración inicial me permite garantizar tu seguridad y la eficacia del tratamiento. Necesito evaluar tu piel, confirmar que el procedimiento es adecuado para ti y asegurarme de que no existen contraindicaciones, optimizando así el resultado final. 
+      respuesta: `Aunque sepas lo que quieres, la valoración inicial me permite garantizar tu seguridad y la eficacia del tratamiento. Necesito evaluar tu piel, confirmar que el procedimiento es adecuado para ti y asegurarme de que no existen contraindicaciones, optimizando así el resultado final. 
         Si estás conforme con el tratamiento recomendado y quieres realizarlo ese mismo día, lo más probable es que podamos hacerlo, siempre y cuando el tiempo de la cita lo permita.`,
     },
     {
@@ -215,8 +214,7 @@ export default function Home() {
     },
     {
       pregunta: "¿Cuánto tiempo se tarda en ver resultados?",
-      respuesta:
-        `Depende mucho del tipo de tratamiento: 
+      respuesta: `Depende mucho del tipo de tratamiento: 
 
         • Resultados Inmediatos: En procedimientos como los rellenos con ácido hialurónico, el cambio es visible al momento. No obstante, el resultado final se aprecia mejor a partir de los 7 días, una vez que la inflamación desaparece y el producto se ha asentado. Tendremos una revisión a los 15 días para evaluar el resultado y realizar pequeñas correcciones si fuera necesario.
         • Resultados Progresivos: Otros tratamientos, como los peelings, microneedling, indiba…requieren de varias sesiones para ser efectivos.
@@ -364,65 +362,6 @@ export default function Home() {
                   se trata con ciencia, pero también con corazón.
                 </p>
               </div>
-
-              {/* <div className="space-y-6 pt-8 border-t border-border">
-                <div>
-                  <h3 className="text-2xl font-semibold mb-4 text-foreground">
-                    La Filosofía de TruCare
-                  </h3>
-                  <p className="text-foreground/90 font-light mb-6">
-                    En TruCare creemos en un enfoque estético que respeta los
-                    tiempos, la salud de la piel y la esencia de cada persona.
-                    No trabajamos con fórmulas estándar ni con resultados
-                    rápidos que no se sostienen: apostamos por planes
-                    personalizados basados en ciencia, análisis y coherencia.
-                    Nuestra filosofía se centra en tres pilares:
-                  </p>
-                  <div className="space-y-4">
-                    <div className="flex items-start space-x-4">
-                      <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                      <div>
-                        <h4 className="font-semibold text-foreground mb-1">
-                          Naturalidad
-                        </h4>
-                        <p className="text-sm text-foreground/80">
-                          Realzar lo mejor de ti con resultados equilibrados y
-                          respetuosos.
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex items-start space-x-4">
-                      <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                      <div>
-                        <h4 className="font-semibold text-foreground mb-1">
-                          Acompañamiento real
-                        </h4>
-                        <p className="text-sm text-foreground/80">
-                          seguimiento continuo, educación de la piel y
-                          comunicación clara en cada fase del proceso.
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex items-start space-x-4">
-                      <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                      <div>
-                        <h4 className="font-semibold text-foreground mb-1">
-                          Coherencia y seguridad
-                        </h4>
-                        <p className="text-sm text-foreground/80">
-                          priorizamos tu salud y tu bienestar por encima de
-                          cualquier tendencia del momento.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-foreground/90 font-light mt-2">
-                    TruCare no busca transformar quién eres, sino cuidar lo que
-                    ya tienes y potenciarlo con sentido, profesionalidad y
-                    cercanía.
-                  </p>
-                </div>
-              </div> */}
             </div>
           </div>
         </div>
@@ -580,8 +519,99 @@ export default function Home() {
         </div>
       </section>
 
+      {/* gift card */}
+
+      <section id="tarjeta-regalo" className="py-24 bg-muted/30">
+        <div className="container">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+            <div className="order-1">
+              {/* <div className="relative h-[600px] rounded-sm overflow-hidden shadow-lg">
+              
+              </div> */}
+              <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-4 text-foreground">
+                Regala <span className="font-semibold">Bienestar</span>
+              </h2>
+              <p className="text-lg text-foreground/80 max-w-2xl mb-6 font-light">
+                Con la <span className="font-semibold">Tarjeta regalo Trucare</span>, aciertas siempre: tratamientos de
+                calidad, resultados visibles y una experiencia que marca la
+                diferencia.
+              </p>
+
+              <div>
+                <h3 className="text-xl font-semibold mb-2 text-foreground">
+                  Elige Cómo Quieres Regalar
+                </h3>
+                <p className="text-foreground/80 mb-1 font-light">
+                  <span className="font-semibold">Opción por Importe:</span>{" "}
+                  Regala la cantidad que desees. La persona agasajada podrá
+                  elegir el tratamiento que prefiera.
+                </p>
+
+                <p className="text-foreground/80 mb-1 font-light">
+                  <span className="font-semibold">Opción por Tratamiento:</span>{" "}
+                  Regala un servicio específico (ej. "Pack glow" o "Relleno de
+                  labios").
+                </p>
+              </div>
+              <div>
+                <h3 className="text-xl font-semibold mb-2 mt-2 text-foreground">
+                  Cómo Funciona
+                </h3>
+                <p className="text-foreground/80 mb-1 font-light">
+                  <span className="font-semibold">1. Solicítala:</span> Envíame
+                  un WhatsApp o utiliza el formulario de contacto indicando el
+                  importe o tratamiento que deseas regalar.
+                </p>
+                <p className="text-foreground/80 mb-1 font-light">
+                  <span className="font-semibold">2. Recíbela:</span> Te la
+                  puedo enviar en formato digital por email, lista para imprimir
+                  o reenviar, o puedes recoger la tarjeta física en consulta.
+                </p>
+                <p className="text-foreground/80 mb-1 font-light">
+                  <span className="font-semibold">3. Canje:</span> El
+                  destinatario solo tiene que contactarme para agendar su cita
+                  de valoración y disfrutar de su regalo.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-sm font-semibold mb-2 mt-2 text-foreground">
+                  Condiciones Importantes
+                </h3>
+                <p className="text-foreground/80 mb-1 text-xs font-light">
+                  * La tarjeta es válida por 12 meses desde la fecha de compra.
+                </p>
+                <p className="text-foreground/80 mb-1 text-xs font-light">
+                  * Todos los tratamientos se inician con la valoración
+                  dermoestética para garantizar la máxima seguridad y
+                  resultados.
+                </p>
+              </div>
+
+                <div className="text-center mt-8">
+            <Button
+              onClick={handleCalendlyClick}
+              className="bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-1 rounded-sm font-medium inline-flex items-center gap-2"
+            >
+              Solicitar tarjeta regalo
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </div>
+            </div>
+
+            <div className="order-2">
+              <img
+                src="/images/tarjeta-regalo.jpeg"
+                alt="Tarjeta Regalo"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        
+        </div>
+      </section>
+
       {/* Testimonios */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-24 bg-background ">
         <div className="container">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-4 text-foreground">
@@ -628,7 +658,7 @@ export default function Home() {
       </section>
 
       {/* Preguntas Frecuentes */}
-      <section className="py-24 bg-background">
+      <section className="py-24 bg-muted/30">
         <div className="container">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-4 text-foreground">
@@ -662,7 +692,10 @@ export default function Home() {
                 </button>
                 {expandedFAQ === index && (
                   <div className="px-6 pb-6 border-t border-border">
-                    <p className="text-foreground/80 font-light leading-relaxed" style={{ whiteSpace: 'pre-line' }}>
+                    <p
+                      className="text-foreground/80 font-light leading-relaxed"
+                      style={{ whiteSpace: "pre-line" }}
+                    >
                       {faq.respuesta}
                     </p>
                   </div>
